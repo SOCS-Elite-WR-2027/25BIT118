@@ -114,7 +114,6 @@ class _AppShellState extends State<AppShell> {
     return ListenableBuilder(
       listenable: widget.repository,
       builder: (context, _) {
-        final colorScheme = Theme.of(context).colorScheme;
         final platformDark =
             MediaQuery.platformBrightnessOf(context) == Brightness.dark;
         final isDark = widget.themeMode == ThemeMode.dark ||
@@ -145,17 +144,14 @@ class _AppShellState extends State<AppShell> {
           appBar: AppBar(
             title: Row(
               children: [
-                Container(
-                  width: 34,
-                  height: 34,
-                  decoration: BoxDecoration(
-                    color: colorScheme.primary,
-                    borderRadius: BorderRadius.circular(10),
-                  ),
-                  child: Icon(
-                    Icons.phone_in_talk_rounded,
-                    size: 19,
-                    color: colorScheme.onPrimary,
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(9),
+                  child: Image.asset(
+                    'assets/images/app_logo.png',
+                    width: 34,
+                    height: 34,
+                    fit: BoxFit.cover,
+                    semanticLabel: 'CalloraLang logo',
                   ),
                 ),
                 const SizedBox(width: 10),
