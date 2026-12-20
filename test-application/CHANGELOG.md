@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [7b1454b] - 2026-12-20 17:45:07 IST
+
+- **Progression**: `da31762` --> `8b28562` --> `7b1454b`
+- **Old Commit Hash**: `da31762` (changelog commit: `8b28562`)
+- **New Commit Hash**: `7b1454b`
+- **Timestamp (IST)**: `2026-12-20 17:45:07 IST`
+- **Commit Message**: `feat(brand): set CalloraLang app logo for Android, web, and AppBar`
+
+### Progression Summary
+Added Source-Code/assets/images/app_logo.png (447x447 transparent rounded PNG) generated from the user-provided images.jpg.
+Registered the logo in pubspec.yaml and replaced the AppShell AppBar placeholder icon with the bundled image.
+Regenerated Android mipmap launcher icons (mdpi through xxxhdpi) and Web/PWA icons (favicon, Icon-192/512, maskable 192/512).
+Verified flutter analyze (0 issues) and flutter test (13/13 passed); APK/AAB binaries remain excluded from git.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-20__15-01-46.log (2.8 KB) covers the latest recorded session through 15:55 IST.
+It records searching Chrome for a modern CalloraLang app logo, saving the page assets, and typing 'set the logo for this app' in VS Code.
+It also shows earlier Snipping Tool captures of CalloraLang in Chrome and copying them into the screenshots folder.
+No newer log entries were written after the server restart around 17:32 IST.
+
+---
+
 ## [da31762] - 2026-12-20 15:37:48 IST
 
 - **Progression**: `dee5225` --> `da31762`
