@@ -102,6 +102,6 @@ Source-Code/lib/
 
 ## 7. Risks & Open Questions
 
-1. **Missing CLI Tools in Environment (`flutter`, `adb`):** Step 1 audit found `flutter` and `adb` missing from `PATH`. Flutter SDK (and Android SDK for APK/AAB builds) must be installed and available in `PATH` before Step 3–5 Flutter commands can run.
-2. **Repository Root & `origin` Remote:** The template lives inside `test-application/` (whose `origin` currently points to `Common-Template.git`), while the parent workspace folder (`mobile application/`) has an uninitialized `master` `.git` repo. Confirm whether development stays in `test-application/` and provide the target `origin` repository URL before Step 3's push.
-3. **OpenCode User Config & Windows Keylogger:** User-level OpenCode config could not be read from the restricted sandbox; Windows keylogger status (`setup/keylogger/Windows/check.ps1`) will be checked in Step 5.
+1. **CLI Tools in Environment (`flutter` PASS, `adb` not on `PATH`):** Step 1 audit verified `Flutter 3.50.3` (Dart `3.14.3`), `Git 2.56.1`, `Python 3.14.5`, and `OpenCode 1.19.6` are installed and on `PATH`. Only `adb` is missing from `PATH`, though `adb.exe` exists at `%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe` (0 Android devices/emulators currently attached).
+2. **Repository Root & `origin` Remote (No Push Yet):** Development stays in `test-application/`. Keep the existing `origin` unchanged (`Common-Template.git`) and do **not** push until the user provides the correct target repository URL. The parent workspace folder (`mobile application/`) has a separate uninitialized `.git` repo that should not be pushed to.
+3. **OpenCode User Config & Windows Keylogger:** Global OpenCode config (`~/.config/opencode/opencode.jsonc`) and repo config (`opencode.json`) are present. Windows keylogger logs exist in `setup/keylogger/Windows/logs/` (newest: `2026-12-20__11-12-52.log`); full status check via `setup/keylogger/Windows/check.ps1` runs in Step 5.
